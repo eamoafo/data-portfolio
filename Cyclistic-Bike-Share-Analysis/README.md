@@ -31,8 +31,30 @@ Analyze historical bike-trip data to identify differences in riding behavior bet
 ## Project Status
 
 - [x] Ask — Define the business problem
-- [ ] Prepare — Obtain and understand the data
-- [ ] Process — Clean and transform the data
-- [ ] Analyze — Identify trends and insights
+- [x] Prepare — Obtain and understand the January 2025 dataset
+- [x] Process — Clean and validate the January 2025 dataset
+- [ ] Analyze — Identify riding patterns and differences
 - [ ] Share — Develop visualizations
 - [ ] Act — Provide business recommendations
+
+## Data Cleaning — January 2025
+
+The January 2025 Divvy bike-share dataset contained **138,628 trip records**. Data cleaning and validation were performed using MySQL Workbench.
+
+### Key Cleaning Activities
+
+- Checked ride identifiers for duplicates.
+- Standardized missing station information by converting empty strings to SQL `NULL`.
+- Converted trip timestamps from `TEXT` to `DATETIME(3)`.
+- Validated trip durations and geographical coordinates.
+- Preserved unusual trip durations for further evaluation.
+- Retained all **138,628 records** in the cleaned dataset.
+
+### Data Cleaning Deliverables
+
+- [SQL Data Cleaning Script](01_january_data_cleaning.sql)
+- [January 2025 Data Cleaning Report](January_Data_Cleaning_Report.md)
+
+### Project Scope
+
+This analysis focuses on January 2025. Because the dataset covers only one winter month, findings should not be generalized to year-round riding patterns without additional data.
